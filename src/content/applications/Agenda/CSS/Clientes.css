@@ -1,0 +1,41 @@
+/* Clientes.css */
+
+.client-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Espaço entre os campos */
+}
+
+.search-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+  
+.client-list {
+  margin-top: 10px;
+  padding: 0;
+  list-style: none;
+}
+  
+  .client-item {
+    cursor: pointer;
+    padding: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+  }
+  
+  .client-item:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .buttonAlert {
+    color: red;
+    margin-left: 10px;
+  }
+  
+  .search-container .textfield {
+    width: 50%; /* Ajuste a largura conforme necessário */
+  }

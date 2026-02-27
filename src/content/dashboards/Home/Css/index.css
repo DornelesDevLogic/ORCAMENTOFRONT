@@ -1,0 +1,76 @@
+.product-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    margin-left: -30px;
+    margin-right: 10px;
+  }
+  
+  .product-info {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    margin-left: 5px
+  }
+  
+  .product-buttons {
+    display: flex;
+    align-items: center;
+  }
+  
+  .product-buttons button {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+  
+/* Ocultar elementos com a classe print-only na tela */
+.print-only {
+  display: none;
+}
+
+/* Mostrar elementos com a classe print-only apenas na impressão */
+@media print {
+  .print-only {
+    display: block;
+  }
+}
+
+
+.loading-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999; /* Certifique-se de que fique acima de outros elementos */
+}
+
+.success-message {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.success-message {
+  background-color: #d4edda; /* Cor de fundo verde claro */
+  color: #155724; /* Cor do texto verde escuro */
+  border: 1px solid #c3e6cb; /* Borda verde claro */
+  padding: 10px; /* Espaçamento interno */
+  border-radius: 5px; /* Cantos arredondados */
+  margin-top: 10px; /* Espaçamento acima */
+  transition: opacity 0.5s; /* Transição suave ao aparecer/desaparecer */
+  animation: fadeIn 0.5s; /* Efeito de fade in */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0; /* Começa invisível */
+  }
+  to {
+    opacity: 1; /* Termina visível */
+  }
+}

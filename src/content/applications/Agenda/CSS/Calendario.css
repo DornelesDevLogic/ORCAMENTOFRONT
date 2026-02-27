@@ -1,0 +1,138 @@
+/* Calendário customizado */
+.custom-calendar {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.custom-calendar .rbc-toolbar {
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.custom-calendar .rbc-header {
+  background-color: #f0f0f0;
+  padding: 8px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.custom-calendar .rbc-time-slot {
+  background-color: #fafafa;
+  border-bottom: 1px solid #ddd;
+}
+
+.custom-calendar .rbc-event {
+  background-color: #4caf50;
+  color: white;
+  padding: 4px;
+  border-radius: 4px;
+  border: 1px solid black;
+  margin-top: 5px; /* Aumenta a distância entre os eventos */
+  margin-bottom: 5px;
+}
+
+.custom-calendar .rbc-today {
+  background-color: #e3f2fd !important;
+}
+
+.custom-calendar .rbc-timeslot-group {
+  border-bottom: none;
+}
+
+.custom-calendar .rbc-time-header-content {
+  border-left: none;
+}
+
+/* Ajuste para evitar o fundo azul nas células */
+.custom-calendar .rbc-day-bg {
+  background-color: white !important;
+}
+
+.rbc-time-content .rbc-time-slot {
+  height: 60px; /* Aumente o valor conforme necessário */
+}
+
+/* Aumentar a largura das colunas */
+.rbc-time-column {
+  min-width: 120px; /* Aumente o valor conforme necessário */
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 20px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  width: 900px; /* Aumenta a largura */
+  max-width: 95%; /* Define um limite para a largura */
+  height: 80vh; /* Aumenta a altura relativa ao tamanho da tela */
+  overflow-y: auto; /* Adiciona rolagem vertical caso o conteúdo exceda a altura */
+}
+
+
+.rbc-calendar {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.rbc-toolbar {
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.rbc-header {
+  background-color: #f0f0f0;
+  padding: 8px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.rbc-time-slot {
+  background-color: #fafafa;
+  border-bottom: 1px solid #ddd;
+}
+
+.rbc-event {
+  background-color: #4caf50;
+  color: white;
+  padding: 4px;
+  border-radius: 4px;
+  border: none;
+}
+
+.rbc-today {
+  background-color: #e3f2fd !important;
+}
+
+.rbc-timeslot-group {
+  border-bottom: none;
+}
+
+.rbc-time-header-content {
+  border-left: none;
+}

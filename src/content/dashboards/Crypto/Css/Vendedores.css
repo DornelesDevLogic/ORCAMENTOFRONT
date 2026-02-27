@@ -1,0 +1,21 @@
+/* Vendedores.css */
+ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  li {
+    cursor: pointer;
+    padding: 5px;
+  }
+  
+  li:hover {
+    background-color: #f0f0f0;
+  }
+  
+  button {
+    margin: 5px;
+  }
+  
+  /* Ajuste os estilos dos componentes conforme necessário */
+  

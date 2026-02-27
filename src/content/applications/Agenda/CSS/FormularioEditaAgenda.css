@@ -1,0 +1,112 @@
+/* CSS para o layout do Formulário 
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  */
+
+  /* Estilizando o modal 
+  .modal-content {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    width: 80%;
+    max-width: 800px;
+    max-height: 90vh;
+    overflow-y: auto; /* Adiciona rolagem ao conteúdo */
+    /* display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+  */
+  
+  
+  /* Adicionando os botões no topo do formulário */
+  /*
+  .modal-content > .buttons-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    width: 100%;
+  }
+  
+  .modal-content > .buttons-container > button {
+    margin-top: 10px;
+    width: 45%;
+  }
+  
+  .modal-content > .form-content {
+    flex-grow: 1;
+    overflow-y: auto; /* Permite rolagem para o conteúdo 
+    /
+  }
+  
+  
+  /*
+   Estilizando o modal de formatação */
+
+  
+
+  /* Formulario.css */
+ /* FormularioEditaAgenda.css */
+
+.formulario {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  /* Adicionando bordas arredondadas ao contêiner */
+  border-radius: 8px;
+}
+
+.campo input {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  /* Arredondando as bordas dos inputs */
+  border-radius: 6px;
+}
+
+.campo input:focus {
+  border-color: #007bff;
+  outline: none;
+  /* Mantendo o arredondamento no estado de foco */
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+
+  .input-icone {
+    position: relative;
+  }
+  
+  .input-icone .icone {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777;
+  }
+  
+  .input-icone input {
+    padding-left: 35px;
+  }
+  
+  
+  .erro-data {
+    color: red;
+    margin-top: 5px;
+    font-size: 0.875rem;
+  }
+  
+ 
+  
